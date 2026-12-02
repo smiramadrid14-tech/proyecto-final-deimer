@@ -70,7 +70,7 @@ proyecto-final/
 |   |-- estilos.css     (Estilos visuales, diseño responsivo y colores)
 |-- js/
 |   |-- app.js          (Lógica de negocio, validaciones, métodos de arrays y DOM)
-|-- Readme.md           (Documentación del proyecto)
+|-- Readme.md           (Documentación del proyecto) 
 
 
 TECNOLOGÍAS Y CONCEPTOS APLICADOS
