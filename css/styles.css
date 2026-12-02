@@ -1,0 +1,267 @@
+
+/* ESTILOS GENERALES */
+
+body {
+    background-color: #f1f4f8;
+    font-family: Arial, sans-serif;
+    color: #303e4c;
+    margin: 0;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ENCABEZADO */
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #263b50;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #667788;
+}
+
+
+/* SECCIONES */
+
+.seccion {
+    margin-bottom: 25px;
+    padding: 20px;
+    border: 1px solid #dce2e8;
+    border-radius: 8px;
+}
+
+.seccion h2 {
+    color: #263b50;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+
+/* FORMULARIOS */
+
+.formulario {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.consultas {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 18px;
+    align-items: end;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px;
+    border: 1px solid #cbd3dc;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: white;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #198754;
+}
+
+.campo-boton {
+    justify-content: end;
+}
+
+
+/* BOTONES */
+
+button {
+    background-color: #198754;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #146c43;
+}
+
+.boton-limpiar {
+    background-color: #c0392b;
+    margin-top: 20px;
+}
+
+.boton-limpiar:hover {
+    background-color: #922b21;
+}
+
+
+/* MENSAJES */
+
+.mensaje {
+    margin-bottom: 0;
+    font-weight: bold;
+}
+
+.resultado-busqueda {
+    font-weight: bold;
+    color: #263b50;
+}
+
+
+/* TABLA */
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    min-width: 750px;
+}
+
+th,
+td {
+    padding: 12px 10px;
+    border: 1px solid #dce2e8;
+    text-align: center;
+    font-size: 14px;
+}
+
+th {
+    background-color: #e8eef7;
+    color: #263b50;
+}
+
+.sin-registros {
+    color: #777;
+    padding: 20px;
+}
+
+
+/* PRIORIDADES */
+
+.prioridad-baja {
+    color: #198754;
+    font-weight: bold;
+}
+
+.prioridad-media {
+    color: #b7791f;
+    font-weight: bold;
+}
+
+.prioridad-alta {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+
+/* NOMBRES DE EQUIPOS */
+
+#listaNombres {
+    color: #4b5b6b;
+    line-height: 1.6;
+}
+
+
+/* INDICADORES */
+
+.indicadores {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.indicador {
+    background-color: #f1f4f8;
+    padding: 15px;
+    border-radius: 7px;
+    text-align: center;
+}
+
+.indicador h3 {
+    font-size: 14px;
+    color: #667788;
+    margin-top: 0;
+}
+
+.indicador p {
+    color: #198754;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+
+/* DISEÑO PARA PANTALLAS PEQUEÑAS */
+
+@media (max-width: 750px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .contenedor {
+        padding: 15px;
+    }
+
+    .formulario {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .consultas {
+        grid-template-columns: 1fr;
+    }
+
+    .indicadores {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .indicadores {
+        grid-template-columns: 1fr;
+    }
+
+}
